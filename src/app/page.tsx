@@ -32,7 +32,7 @@ export default function Home() {
           </a>
 
           <a
-            href="https://github.com/"
+            href="https://github.com/ferrovynjs"
             target="_blank"
             rel="noopener noreferrer"
             aria-label="GitHub"
@@ -74,7 +74,7 @@ export default function Home() {
             </a>
 
             <a
-              href="https://github.com/"
+              href="https://github.com/ferrovynjs"
               target="_blank"
               rel="noopener noreferrer"
               className="flex items-center gap-2 font-medium text-zinc-300 hover:text-white"
