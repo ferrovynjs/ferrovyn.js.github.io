@@ -1,4 +1,3 @@
-
 "use client";
 
 import { useState } from "react";
@@ -39,7 +38,7 @@ export default function Home() {
             aria-label="GitHub"
             className="hover:text-white"
           >
-            <Github size={22} />
+            <SiGithub size={22} />
           </a>
         </nav>
       </header>
@@ -48,20 +47,14 @@ export default function Home() {
         <section className="w-full max-w-6xl text-center">
           <h1 className="text-5xl font-extrabold leading-tight tracking-tight sm:text-6xl lg:text-7xl">
             Build something{" "}
-            <span className="text-violet-500">
-              extraordinary.
-            </span>
-
-            <span className="mt-2 block">
-              Build with Ferrovyn.
-            </span>
+            <span className="text-violet-500">extraordinary.</span>
+            <span className="mt-2 block">Build with Ferrovyn.</span>
           </h1>
 
           <p className="mx-auto mt-10 max-w-3xl text-lg leading-relaxed text-zinc-400">
-            ferrovyn.js is a powerful and intuitive Node.js
-            library for interacting with the Ferrovyn API.
-            Build bots, automate communities, and create
-            unique experiences with ease.
+            ferrovyn.js is a powerful and intuitive Node.js library for
+            interacting with the Ferrovyn API. Build bots, automate communities,
+            and create unique experiences with ease.
           </p>
 
           <div className="mt-12 flex flex-wrap items-center justify-center gap-8">
